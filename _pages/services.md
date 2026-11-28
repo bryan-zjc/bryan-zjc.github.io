@@ -8,12 +8,12 @@ author_profile: true
 ## Reviewing activities
 
 ### Journals
+- Transportation Research Part B/C
 - IEEE Transactions on Intelligent Transportation Systems
 - Computer-Aided Civil and Infrastructure Engineering
-- Transportation Letters: The International Journal of Transportation Research
 - Engineering Applications of Artificial Intelligence
+- Transportation Letters: The International Journal of Transportation Research
 - International Journal of Transportation Science and Technology
-- Transportation Engineering
 
 
 ### Conferences
