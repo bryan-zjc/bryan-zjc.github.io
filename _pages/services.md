@@ -8,7 +8,7 @@ author_profile: true
 ## Reviewing activities
 
 ### Journals
-- Transportation Research Part B/C
+- Transportation Research Part C
 - IEEE Transactions on Intelligent Transportation Systems
 - Computer-Aided Civil and Infrastructure Engineering
 - Engineering Applications of Artificial Intelligence
