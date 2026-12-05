@@ -12,7 +12,8 @@ author_profile: true
 - IEEE Transactions on Intelligent Transportation Systems
 - Computer-Aided Civil and Infrastructure Engineering
 - Engineering Applications of Artificial Intelligence
-- Transportation Letters: The International Journal of Transportation Research
+- IEEE Transactions on Automation Science and Engineering
+- Transportation Letters
 - International Journal of Transportation Science and Technology
 
 
